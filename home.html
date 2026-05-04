@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-32">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloodborne Wiki - Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="images/ikona.png">
+</head>
+<body class="body1">
+
+<div id="auth-overlay" class="auth-overlay">
+    <div class="auth-container">
+        
+        <div id="login-box" class="auth-panel active">
+            <h2 class="blood-title">The Dream Beckons</h2>
+            <div class="input-group">
+                <input type="text" id="login-user" placeholder="Enter Name..." autocomplete="off">
+                <input type="password" id="login-pass" placeholder="Enter Password...">
+            </div>
+            <button id="btn-login" class="blood-btn">AWAKEN</button>
+            <p class="switch-text">New to the hunt? <span id="to-register">Register</span></p>
+        </div>
+
+        <div id="register-box" class="auth-panel">
+            <h2 class="blood-title">Join the Covenant</h2>
+            <div class="input-group">
+                <input type="text" id="reg-user" placeholder="Choose Name..." autocomplete="off">
+                <input type="password" id="reg-pass" placeholder="Choose Password...">
+            </div>
+            <button id="btn-register" class="blood-btn">SIGN CONTRACT</button>
+            <p class="switch-text">Already a Hunter? <span id="to-login">Go Back</span></p>
+        </div>
+    </div>
+</div>
+
+<div id="hunter-status" class="hunter-status" style="display: none;">
+    <div class="status-content">
+        <span class="status-label">Hunter Online:</span>
+        <span id="active-user-name" class="status-name"></span>
+        <button id="btn-logout" title="Abandon the Dream">X</button>
+    </div>
+</div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo-title">
+        <a href="home.html"><img src="images/logo.png" alt="Bloodborne Logo" class="site-logo"></a>
+      </div>
+	  <input type="checkbox" id="menu-toggle">
+	  <label for="menu-toggle" class="menu-icon">&#9776;</label>
+      <nav class="main-nav">
+        <a href="home.html" class="active">Home</a>
+        <a href="lore.html">Lore</a>
+        <a href="bosses.html">Bosses</a>
+        <a href="gameplay.html">Gameplay</a>
+        <a href="gallery.html">Gallery</a>
+		<a href="fashion.html">Fashion</a>
+        <a href="about.html">About Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Welcome</h2>
+      <p>Uncover the mysteries of Yharnam, the Old Blood, and the hunters who dare to face the nightmare.</p>
+      <a href="lore.html" class="btn">Enter the Hunt</a>
+    </div>
+  </section>
+
+  <section class="intro">
+    <div class="container intro-grid">
+      <article>
+        <a href="lore.html#city-of-yharnam"><h3>The City of Yharnam</h3>
+        <p>An ancient city known for its miraculous medical remedy. But something sinister lurks within its streets.</p></a>
+      </article>
+      <article>
+        <a href="lore.html#hunters-and-the-hunt"><h3>The Hunters</h3>
+        <p>Armed with trick weapons and courage, the Hunters purge beasts and uncover the truth behind the Healing Church.</p></a>
+      </article>
+      <article>
+        <a href="lore.html#the-great-ones"><h3>The Nightmare</h3>
+        <p>As the night deepens, reality and nightmare intertwine. Only the worthy will survive the Hunt.</p></a>
+      </article>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Bloodborne Wiki. Fan page created for educational purposes.</p>
+  </footer>
+  
+  <script src="script.js"></script>
+  
+</body>
+</html>

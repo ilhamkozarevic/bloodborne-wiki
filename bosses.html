@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-32">
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bosses - Bloodborne Fan Wiki</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="images/ikona.png">
+</head>
+<body class="body3">
+
+<div id="hunter-status" class="hunter-status" style="display: none;">
+    <div class="status-content">
+        <span class="status-label">Hunter Online:</span>
+        <span id="active-user-name" class="status-name"></span>
+        <button id="btn-logout" title="Abandon the Dream">X</button>
+    </div>
+</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo-title">
+        <a href="home.html"><img src="images/logo.png" alt="Bloodborne Logo" class="site-logo"></a>
+      </div>
+	  <input type="checkbox" id="menu-toggle">
+	  <label for="menu-toggle" class="menu-icon">&#9776;</label>
+      <nav class="main-nav">
+        <a href="home.html">Home</a>
+        <a href="lore.html">Lore</a>
+        <a href="bosses.html" class="active">Bosses</a>
+        <a href="gameplay.html">Gameplay</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="fashion.html">Fashion</a>
+        <a href="about.html">About Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+  
+	<div class="search-container">
+    <input type="text" id="boss-search" placeholder="Search for a boss name...">
+	</div>
+  
+    <h2 class="section-title">Bosses</h2>
+    <p class="muted center-text">Browse through all bloodborne bosses — click the image to jump directly to their detailed section below.</p>
+
+    <!-- ===== Boss Gallery ===== -->
+    <section id="#top" class="boss-gallery">
+      <a href="#cleric"><img src="images/gif1.webp" alt="Cleric Beast"><span>Cleric Beast</span></a>
+      <a href="#gascoigne"><img src="images/gif2.gif" alt="Father Gascoigne"><span>Father Gascoigne</span></a>
+      <a href="#amelia"><img src="images/gif3.gif" alt="Vicar Amelia"><span>Vicar Amelia</span></a>
+      <a href="#celestial"><img src="images/gif4.gif" alt="Celestial Emissary"><span>Celestial Emissary</span></a>
+      <a href="#ebrietas"><img src="images/gif5.gif" alt="Ebrietas"><span>Ebrietas, Daughter of the Cosmos</span></a>
+      <a href="#bloodstarved"><img src="images/gif6.gif" alt="Blood-starved Beast"><span>Blood-starved Beast</span></a>
+      <a href="#shadow"><img src="images/gif7.webp" alt="Shadow of Yharnam"><span>Shadow of Yharnam</span></a>
+      <a href="#rom"><img src="images/gif8.gif" alt="Rom, the Vacuous Spider"><span>Rom, the Vacuous Spider</span></a>
+      <a href="#witch"><img src="images/gif9.webp" alt="Witch of Hemwick"><span>Witch of Hemwick</span></a>
+      <a href="#one-reborn"><img src="images/gif10.gif" alt="One Reborn"><span>One Reborn</span></a>
+      <a href="#logarius"><img src="images/gif11.gif" alt="Martyr Logarius"><span>Martyr Logarius</span></a>
+      <a href="#paarl"><img src="images/gif12.gif" alt="Darkbeast Paarl"><span>Darkbeast Paarl</span></a>
+      <a href="#amygdala"><img src="images/gif13.gif" alt="Amygdala"><span>Amygdala</span></a>
+      <a href="#mergo"><img src="images/gif14.gif" alt="Mergo's Wet Nurse"><span>Mergo's Wet Nurse</span></a>
+      <a href="#micolash"><img src="images/gif15.gif" alt="Micolash"><span>Micolash, Host of the Nightmare</span></a>
+      <a href="#gehrman"><img src="images/gif16.gif" alt="Gehrman"><span>Gehrman, the First Hunter</span></a>
+      <a href="#moon"><img src="images/gif17.gif" alt="Moon Presence"><span>Moon Presence</span></a>
+      <!-- DLC bosses -->
+      <a href="#ludwig"><img src="images/gif18.gif" alt="Ludwig, The Holy Blade"><span>Ludwig, The Holy Blade</span></a>
+      <a href="#living-failures"><img src="images/gif19.gif" alt="Living Failures"><span>Living Failures</span></a>
+      <a href="#maria"><img src="images/gif20.gif" alt="Lady Maria"><span>Lady Maria of the Astral Clocktower</span></a>
+      <br><a href="#orphan"><img src="images/gif21.gif" alt="Orphan of Kos"><span>Orphan of Kos</span></a>
+      <br><a href="#laurence"><img src="images/gif22.gif" alt="Laurence, The First Vicar"><span>Laurence, The First Vicar</span></a>
+    </section>
+
+    <!-- ===== Main Boss List ===== -->
+    <section class="boss-list">
+
+      <!-- Example Boss Template -->
+      <article id="cleric" class="boss-card">
+        <h3>Cleric Beast</h3>
+        <img src="images/boss1.jpg" alt="Cleric Beast">
+        <p>A massive beast of extraordinary agility and long reach, known for its devastating sweeping attacks. Its towering form and relentless aggression make it a terrifying foe, especially for hunters encountering it for the first time. The beast roams the outskirts of Yharnam with predatory instincts, leaping from buildings and swinging its massive claws with deadly precision. Its sheer size and unpredictable movement make it a true test of early-game skill, forcing players to balance aggression with careful evasion.</p>
+        <h4>Phases</h4>
+        <ol>
+          <li>Single phase with long, sweeping combos that require precise dodging.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Ranged attacks and lateral dodges.</li>
+          <li>Fire Molotovs deal extra damage.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/PwHgNxF7v9c?si=0GoFK18RaG1C5jku" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+
+      <article id="gascoigne" class="boss-card">
+        <h3>Father Gascoigne</h3>
+        <img src="images/boss2.jpg" alt="Father Gascoigne">
+        <p>An early hunter who succumbs to the beastly scourge, Gascoigne is both tragic and terrifying. Once a proud protector of Yharnam, his descent into madness is evident in his desperate, erratic attacks. His mastery of firearms and blades, combined with sudden bursts of feral strength, challenges hunters to adapt quickly. The fight emphasizes timing, parrying, and understanding the duality of man and beast in the hunt.</p>
+        <h4>Phases</h4>
+        <ol>
+          <li>Humanoid — fast melee attacks with opportunities to parry.</li>
+          <li>Beast Form — increased speed and power, requiring high mobility.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Fire attacks are moderately effective.</li>
+          <li>Parry and Visceral (riposte) in humanoid form.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/Fv7BGE2SFTc?si=4e4qnPDocFw2fHeh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+
+      <article id="amelia" class="boss-card">
+        <h3>Vicar Amelia</h3>
+        <img src="images/boss3.jpg" alt="Vicar Amelia">
+        <p>A colossal, transformed cleric embodying both holy authority and monstrous power. Her towering presence and swinging strikes create a daunting battlefield, with every blow threatening to overwhelm inexperienced hunters. Her ability to heal mid-battle adds tension, requiring hunters to plan their attacks carefully. Her movements are slow but deliberate, forcing precise dodging and punishing missteps severely.</p>
+        <h4>Phases</h4>
+        <ol>
+          <li>Single transformed form with wide-reaching attacks and self-healing.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Fire Paper and Molotovs are highly effective.</li>
+          <li>Aim for legs and avoid frontal attacks.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/yAgEQwX6q6Q?si=2opqB710o4EuuAdp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+	  
+	  <article id="celestial" class="boss-card">
+        <h3>Celestial Emissary</h3>
+        <img src="images/boss4.jpg" alt="Celestial Emissary">
+        <p>A multi-bodied, otherworldly creature with an ethereal appearance, the Celestial Emissary presents a fight that blends strategy with awe. Its multiple forms summon copies and can teleport around the arena, creating confusion. Its attacks are elegant yet lethal, highlighting the cosmic horror lurking in Yharnam. Players must pay attention to positioning and target the right body at the right moment.</p>
+        <h4>Phases</h4>
+        <ol>
+          <li>Multiple bodies act as one, splitting into smaller Celestials once the main body is damaged.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Fire and Bolt attacks are effective.</li>
+          <li>Focus on eliminating smaller adds first.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/nQgK4o1eY1c?si=UOSr0jFdEVRM5qI2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+	  
+	  <article id="ebrietas" class="boss-card">
+        <h3>Ebrietas, Daughter of the Cosmos</h3>
+        <img src="images/boss5.png" alt="Ebrietas, Daughter of the Cosmos">
+        <p>A towering, eldritch creature sealed away in the depths of the Healing Church, Ebrietas exudes otherworldly menace. Her elongated limbs and cosmic aura give her a spectral, alien presence. She attacks with a mix of physical strikes and psychic energy, her movements fluid and mesmerizing. The environment surrounding her amplifies the feeling of confronting something beyond human comprehension.</p>
+        <h4>Phases</h4>
+        <ol>
+          <li>Single phase with a mix of physical and arcane attacks.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Bolt and Fire Paper deal extra damage.</li>
+          <li>Keep distance and punish attack recovery frames.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/ROJqQAg9vtk?si=BOdI3tnIdY6yO3LR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+	  
+	  <article id="bloodstarved" class="boss-card">
+        <h3>Blood-starved Beast</h3>
+        <img src="images/boss6.webp" alt="Blood-starved-Beast">
+        <p>A grotesque, fast-moving monster enveloped in a toxic cloud of blood. Its relentless pace and poisonous attacks create a fight that punishes hesitation. The creature’s emaciated yet sinewy frame strikes fear, as every swipe and lunge can inflict lingering blood loss. Hunters must navigate both the beast’s aggression and the hazardous environment of the decrepit streets.</p>
+        <h4>Phases</h4>
+        <ol>
+          <li>Single phase with continuous, fast attacks and toxic spread.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Antidotes help mitigate poison.</li>
+          <li>Fire and ranged attacks are advantageous.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/Vtj19enwgSE?si=AJDNalrh6iR_lgqA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+	  
+	  <article id="shadow" class="boss-card">
+        <h3>Shadow of Yharnam</h3>
+        <img src="images/boss7.jpg" alt="Shadow-of-Yharnam">
+        <p>Not a single creature, but a coordinated group of three hunters manifesting the dark fate of Yharnam. Each wields unique weapons and tactics, forcing players to prioritize targets and react to combined assaults. Their synchronized attacks and ability to vanish into shadows make them unpredictable. The fight embodies the haunting repetition of the hunter’s curse.</p>
+        <h4>Phases</h4>
+        <ol>
+          <li>First phase — three enemies attacking independently.</li>
+		  <li>Later phase — gain fire attacks and additional summon effects.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Lightning and physical attacks.</li>
+          <li>Avoid confined spaces to manage movement.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/AoLVuHcXXYk?si=C5uRFn3NVRn3d5VV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+	  
+	  <article id="rom" class="boss-card">
+        <h3>Rom, the Vacuous Spider</h3>
+        <img src="images/boss8.webp" alt="Rom-The-Vacuous-Spider">
+        <p>A massive spider that bridges Yharnam and the cosmic unknown. Rom’s serene, almost hypnotic presence contrasts with the deadly swarms of smaller spiders that accompany it. Its slow, deliberate attacks combined with summoning minions require patience and precise area control. The fight emphasizes both spatial awareness and the tension of fighting a surreal, almost dreamlike foe.</p>
+        <h4>Phases</h4>
+        <ol>
+          <li>Single phase with minion spawns and magical projectiles.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Fire attacks damage both Rom and its kin.</li>
+          <li>Target adds first to reduce chaos.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/VbN4AB4T8ho?si=sVoFsuN-ks_GRS6S" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+	  
+	  <article id="witch" class="boss-card">
+        <h3>Witch of Hemwick</h3>
+        <img src="images/boss9.webp" alt="Witch-of-Hemwick">
+        <p>A coven of witches inhabiting Hemwick Charnel Lane, the Witch of Hemwick is a fight against deceit and illusions. The witches can vanish and attack unpredictably, blending magical assaults with summoning minions. Their eerie chants and manipulation of dark energy create a tense and unsettling atmosphere. Success demands observation, timing, and strategic targeting of the real threats.</p>
+        <h4>Phases</h4>
+        <ol>
+          <li>Single phase with illusion and summoning mechanics.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Fire and quick physical attacks.</li>
+          <li>Focus on the real Witch, not illusions.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/CeZ0peYQt-0?si=rudxidt5Sm3EQPFX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+	  
+	  <article id="one-reborn" class="boss-card">
+        <h3>One Reborn</h3>
+        <img src="images/boss10.jpg" alt="One-Reborn">
+        <p>A grotesque amalgamation of corpses brought to life by dark rituals, One Reborn is an embodiment of Yharnam’s darkest experiments. Its body constantly shifts, creating an ever-changing target. The monstrous form is horrifying, with flailing limbs and a cacophony of sounds that amplify fear. Hunters must navigate both the boss’s unpredictability and the chaotic arena filled with hazards.</p>
+        <h4>Phases</h4>
+        <ol>
+          <li>Single phase with grab, slam, and projectile attacks.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Fire and bolt attacks.</li>
+          <li>Attack when limbs are exposed after certain moves.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/ThdhCbPobIg?si=hDbN6sVDrHIqurrX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+	  
+	  <article id="logarius" class="boss-card">
+        <h3>Martyr Logarius</h3>
+        <img src="images/bos11.jpg" alt="Martyr-Logarius">
+        <p>Once a proud leader of Cainhurst, now an undead martyr, Logarius wields immense skill and a cursed blade. His regal posture and precise strikes demand respect, and his pursuit of the hunter is relentless. Each swing combines elegance and deadly efficiency, representing both the nobility and tragedy of his fall from grace. Mastering dodges and understanding his attack patterns are essential./p>
+        <h4>Phases</h4>
+        <ol>
+          <li>Single humanoid form with high damage combos.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Fire Paper and bolt attacks are effective.</li>
+          <li>Dodge his counters and attack after telegraphed swings.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/YjdHdC8unLQ?si=vVVEuDbnSCmHrV4x" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+	  
+	  <article id="paarl" class="boss-card">
+        <h3>Darkbeast Paarl</h3>
+        <img src="images/boss12.jpg" alt="Darkbeast-Paarl">
+        <p>A massive, electrified beast that embodies pure ferocity. Darkbeast Paarl’s body crackles with electricity as it charges, creating deadly arcs that threaten the hunter from afar. Its rapid lunges and brutal strikes require constant movement and awareness of distance. The cavernous arena amplifies its roars and electricity, making the fight an intense sensory experience.</p>
+        <h4>Phases</h4>
+        <ol>
+          <li>Single phase with lightning-charged attacks.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Bolt attacks reduce its effectiveness.</li>
+          <li>Keep distance and circle to avoid charges.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/aRhvX9N0bP8?si=zqNCTMzjNtNdDvZl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+	  
+	  <article id="amygdala" class="boss-card">
+        <h3>Amygdala</h3>
+        <img src="images/boss13.png" alt="Amygdala">
+        <p>A towering, grotesque entity from the cosmos, Amygdala looms over the battlefield with a sense of incomprehensible scale. Its long, skeletal limbs reach across vast distances, forcing hunters to constantly reposition. The fight embodies cosmic horror, with slow, devastating attacks that punish impatience. Its alien design and eerie presence leave a lasting impression on any who face it.</p>
+        <h4>Phases</h4>
+        <ol>
+          <li>Single phase with devastating area attacks.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Fire and bolt attacks.</li>
+          <li>Target legs when possible to stagger.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/1pDG7bFuSpc?si=5b7t6gRCUqoqw1oH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+	  
+	  <article id="mergo" class="boss-card">
+        <h3>Mergo's Wet Nurse</h3>
+        <img src="images/boss14.png" alt="Mergos-Wet-Nurse">
+        <p>A spectral figure, swift and merciless, guarding the remnants of Mergo’s influence. Her movements are fluid and precise, often appearing behind the hunter in an instant. The eerie fog of the arena and her ghostly appearance heighten the sense of dread. The fight tests reaction speed, parrying skill, and careful positioning to avoid devastating combos.</p>
+        <h4>Phases</h4>
+        <ol>
+          <li>Single shadowy form with high-speed melee attacks.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Fire and bolt attacks.</li>
+          <li>Patience and observation are key to avoiding instant death.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/JG9inYuk-gs?si=1V6C6jwqdewHTVcM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+	  
+	  <article id="micolash" class="boss-card">
+        <h3>Micolash, Host of the Nightmare</h3>
+        <img src="images/boss15.jpg" alt="Micolash-Host-of-the-Nightmare">
+        <p>A cunning and manipulative boss, Micolash leads the hunter through a labyrinthine battle of chase and trap. He uses psychic attacks and summons illusions, keeping players on edge. The fight is less about brute force and more about strategy and patience, as players must navigate a maze while avoiding deadly traps and ambushes.</p>
+        <h4>Phases</h4>
+        <ol>
+          <li>Single phase focusing on arcane and spatial control.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Bolt attacks and ranged pressure.</li>
+          <li>Focus attacks when he is vulnerable during casts.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/44sXRB_KHwE?si=SKB5eRXs4XXQHYuU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+	  
+	  <article id="gehrman" class="boss-card">
+        <h3>Gehrman, the First Hunter</h3>
+        <img src="images/boss16.jpg" alt="Gehrman-the-First-Hunter">
+        <p>The mentor and original hunter of the Hunter’s Dream, Gehrman is a master of speed and precision. His attacks are fluid, combining agility, weapon mastery, and cunning. Facing Gehrman is both a test of skill and a narrative climax, as he embodies the culmination of the hunter’s journey and the tragic cycle of the dream.</p>
+        <h4>Phases</h4>
+        <ol>
+          <li>Human form — fast, varied attacks.</li>
+		  <li>Enhanced phase — increased aggression and combos.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Bolt and Fire Paper are effective.</li>
+          <li>Dodge, counter, and exploit attack recovery.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/mNFFf-JIjlY?si=rtnpIFNtttuZHrIh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+	  
+	  <article id="moon" class="boss-card">
+        <h3>Moon Presence</h3>
+        <img src="images/boss17.png" alt="Moon-Presence">
+        <p>A cosmic entity representing the hidden hand behind the Hunter’s Dream. Its attacks are ethereal, unpredictable, and often overwhelming. The fight forces hunters to confront the full weight of the dream, testing endurance, dodging, and adaptability. Its massive, clawed limbs and alien presence amplify the feeling of confronting a being beyond human comprehension.</p>
+        <h4>Phases</h4>
+        <ol>
+          <li>Single phase with arcane and summon attacks.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Bolt attacks and Fire Paper.</li>
+          <li>Keep distance and strike after telegraphed moves.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/ACTHcfjfsEU?si=GyjG_734ijABI4TN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+
+      <!-- Repeat this structure for all other bosses -->
+
+      <!-- ===== The Old Hunters DLC ===== -->
+      <h3 class="section-title">The Old Hunters DLC</h3>
+
+      <article id="ludwig" class="boss-card">
+        <h3>Ludwig, The Holy Blade</h3>
+        <img src="images/boss18.jpg" alt="Ludwig-The-Holy-Blade">
+        <p>A legendary hunter of the Healing Church, Ludwig wields a massive holy sword. His human form is disciplined and precise, but upon transformation into a beast, he becomes a whirlwind of ferocity. The fight mixes awe and terror, with sweeping sword attacks, leaping strikes, and AoE devastation. Ludwig embodies the tragic duality of man and monster.</p>
+        <h4>Phases</h4>
+        <ol>
+          <li>Human form — disciplined sword techniques with moderate speed.</li>
+          <li>Beast form — enhanced speed, ferocity, and area attacks.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Fire and Bolt attacks are particularly effective.</li>
+          <li>Exploit openings during transformation.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/Wcbn7t2AxlI?si=Z1EheqkppDnF1qrZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+
+      <article id="living-failures" class="boss-card">
+        <h3>Living Failures</h3>
+        <img src="images/boss19.jpg" alt="Living-Failures">
+        <p>A group of spectral sorcerers, corrupted and bound to a ritual. They attack in coordinated, unpredictable patterns, using arcane powers to control the battlefield. The arena feels chaotic, as hunters must manage multiple threats simultaneously. Each Failure has distinct abilities, requiring observation and prioritization to survive their relentless assault.</p>
+        <h4>Phases</h4>
+        <ol>
+          <li>Single phase with multiple enemies casting arcane spells.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Fire attacks disrupt their magic effectively.</li>
+          <li>Take down one enemy at a time to manage pressure.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/jJcMiYSLF4Q?si=2dRRi3fGatihQQDd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+
+      <article id="maria" class="boss-card">
+        <h3>Lady Maria of the Astral Clocktower</h3>
+        <img src="images/boss20.jpg" alt="Lady-Maria">
+        <p>A swift and deadly hunter, Maria’s movements are precise and elegant, masking the lethal intent behind each strike. Her signature weapon, the Rakuyo, allows fluid combos that can punish even the most prepared hunter. The fight emphasizes timing, skill, and adapting to her aggressive, unpredictable attack patterns, while the eerie atmosphere adds tension to every encounter.</p>
+        <h4>Phases</h4>
+        <ol>
+          <li>Single phase with rapid sword combos and evasive attacks.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Fire attacks enhance damage.</li>
+          <li>Maintain distance and punish openings after her combos.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/IdWOFrFbcz8?si=nL8Zi80rUaSq7trz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+
+      <article id="orphan" class="boss-card">
+        <h3>Orphan of Kos</h3>
+        <img src="images/boss21.jpg" alt="Orphan-of-Kos">
+        <p>A tragic and enraged child of the sea, Orphan of Kos is relentless in its aggression and speed. The fight is a whirlwind of devastating strikes, leaps, and telegraphed AoE attacks. Its grief and fury are palpable, making every battle an emotional as well as mechanical challenge. Mastery of dodging, timing, and patience is essential to survive.</p>
+        <h4>Phases</h4>
+        <ol>
+          <li>Single phase — high-speed, relentless melee assaults.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Bolt and fire attacks deal extra damage.</li>
+          <li>Keep moving and strike after dodge windows.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/DxRvPgVijKo?si=TvLFx7sGNdB6mI-n" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+
+      <article id="laurence" class="boss-card">
+        <h3>Laurence, The First Vicar</h3>
+        <img src="images/boss22.jpg" alt="Laurence-The First-Vicar">
+        <p>A founding figure of the Healing Church, Laurence is a massive, flame-wreathed beast in his corrupted form. His wide-reaching fiery attacks and immense strength make him a terrifying encounter. The battlefield becomes a dangerous arena of flame and brute force, testing both the hunter’s agility and strategic thinking under extreme pressure.</p>
+        <h4>Phases</h4>
+        <ol>
+          <li>Single phase with heavy AoE fire and strong melee attacks.</li>
+        </ol>
+        <h4>Weaknesses</h4>
+        <ul>
+          <li>Bolt attacks are especially effective.</li>
+          <li>Stay mobile and punish after his charge attacks.</li>
+        </ul>
+        <h4>Strategy Video</h4>
+        <center><iframe width="560" height="315" src="https://www.youtube.com/embed/fOg0R5Unymc?si=GugYIK55rlj56Gw7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+      </article>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Bloodborne Wiki. Fan page created for educational purposes.</p>
+    </div>
+  </footer>
+  
+  <script src="script.js"></script>
+  
+</body>
+</html>
